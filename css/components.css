@@ -1,0 +1,106 @@
+/* Stilar för knappar, kort, formulär och hero. */
+
+article {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+article img,
+#om-oss img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.pris {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+article .pris {
+  margin-top: auto;
+}
+
+.knapp {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: #ffffff;
+  padding: var(--space-medium-small) var(--space-medium);
+  border: 0;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.knapp:hover {
+  background-color: var(--color-button-hover);
+}
+
+#hero {
+  background-color: var(--color-hero-bg);
+  padding: var(--space-4) var(--space-3);
+  border-radius: 8px;
+}
+
+#hero p {
+  font-size: 1.125rem;
+  max-width: 60ch;
+}
+
+/* Formulär */
+.falt,
+.val {
+  margin-bottom: var(--space-2);
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: var(--space-small);
+}
+
+.val label {
+  display: inline;
+  font-weight: 400;
+  margin-left: var(--space-1);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  max-width: 28rem;
+  padding: var(--space-field-block) var(--space-medium-small);
+  border: 2px solid var(--color-field-border);
+  border-radius: 6px;
+  font: inherit;
+}
+
+fieldset {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  margin: 0 0 var(--space-2);
+  padding: var(--space-medium-small) var(--space-2);
+}
+
+legend {
+  font-weight: 700;
+  padding: 0 var(--space-1);
+}
+
+@media (min-width: 600px) {
+  #hero {
+    padding: var(--space-hero-large) var(--space-section);
+  }
+
+  #hero h2 {
+    font-size: 2.25rem;
+  }
+}
