@@ -1,7 +1,7 @@
 /* Färger, typsnitt och avstånd för Café Kardemumma. */
 
 :root {
---color-primary: #8c1010;
+  --color-primary: #8c1010;
   --color-text: #222222;
   --color-heading: #3b2418;
   --color-header-bg: #5b3a29;
